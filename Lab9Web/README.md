@@ -49,8 +49,3 @@ Lab9Web/
 | `?page=user/delete` (POST saja) | modules/user/delete.php |
 | selain di atas | views/404.php (HTTP 404) |
 
-## Langkah Praktikum
-(isi ringkasan langkah Anda + screenshot di sini)
-
-## Kendala dan Solusi
-(isi kendala yang ditemukan dan cara mengatasinya)
